@@ -1,6 +1,8 @@
 # Relatório de QA para reteste e correção
 
 **Veredito geral** — Aprovado, Reprovado ou Bloqueado.  
+**PR e autor** — Repositório, número e título do PR, branch de origem, autor e rodada.
+
 **Versão e ambiente** — Branch/SHA ou versão implantada por componente, ambiente e perfil de acesso relevante.  
 **Cenários exercitados** — Fluxo, esperado, observado e evidência breve.  
 **Falhas confirmadas** — Quantidade.  
