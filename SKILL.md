@@ -27,3 +27,11 @@ Valide a funcionalidade pela perspectiva de quem a utiliza ou integra. Use o dif
 Informe o escopo, a versão, o ambiente e o veredito. Use **Reprovado** quando houver divergência funcional confirmada, **Bloqueado** quando faltar evidência para concluir um cenário essencial e **Aprovado** quando os critérios essenciais tiverem sido exercitados com o resultado esperado. Se houver falha e bloqueio na mesma rodada, relate ambos.
 
 Para cada cenário, apresente o esperado, o observado e a evidência que permite conferi-lo, como comando e saída relevante, resposta de API, captura de tela ou consulta antes e depois. Marque explicitamente o que ficou sem execução. Para cada bug, forneça passos reproduzíveis, impacto e versão afetada. Limite o veredito ao escopo efetivamente validado.
+
+Use o [modelo de relatório e handoff](references/relatorio.md) para organizar o resultado. Preserve os IDs dos achados ao retestar uma correção e registre o novo resultado na versão efetivamente exercitada.
+
+## Trocar relatórios entre sessões
+
+Em workspace com orquestração configurada, use a pasta da entrega definida pelo AGENTS.md. Leia `retest.md` se corresponder à entrega e à versão disponível. Nesse caso, execute os casos listados e um smoke test dos consumidores diretamente afetados. Se o ambiente ainda estiver em outra versão, registre o reteste como bloqueado. Sem pedido de reteste vigente, derive os cenários do escopo original. Preserve o uso avulso da skill em outros projetos.
+
+Grave o relatório no formato acima em `qa.md`, inclusive quando bloqueado. Identifique task, PRs, rodada inicial ou ID do reteste, versão por componente, ambiente e data. No reteste, dê um resultado individual para cada ID pedido, indicando o esperado, o observado e a evidência. Preserve o resumo do escopo inicial e as pendências anteriores ainda não exercitadas. No chat, informe veredito, contagem de bugs, cenários essenciais bloqueados e caminho do arquivo.
